@@ -1,0 +1,26 @@
+static const char *const register_names[] =
+{
+  "R0.L", "R1.L", "R2.L", "R3.L", "R4.L", "R5.L", "R6.L", "R7.L",
+  "R0.H", "R1.H", "R2.H", "R3.H", "R4.H", "R5.H", "R6.H", "R7.H",
+  "R0", "R1", "R2", "R3", "R4", "R5", "R6", "R7",
+  "R1:0", "R3:2", "R5:4", "R7:6", "P0", "P1", "P2", "P3",
+  "P4", "P5", "SP", "FP", "A0.X", "A1.X", "A0.W", "A1.W",
+  "A0", "A1", "I0", "I1", "I2", "I3", "M0", "M1",
+  "M2", "M3", "B0", "B1", "B2", "B3", "L0", "L1",
+  "L2", "L3",
+  "AZ", "AN", "AC0", "AC1", "AV0", "AV1", "AV0S", "AV1S",
+  "AQ", "V", "VS",
+  "sftreset", "omode", "excause", "emucause", "idle_req", "hwerrcause", "CC", "LC0",
+  "LC1", "ASTAT", "RETS", "LT0", "LB0", "LT1", "LB1",
+  "CYCLES", "CYCLES2", "USP", "SEQSTAT", "SYSCFG", "RETI", "RETX", "RETN",
+  "RETE", "EMUDAT",
+  "R0.B", "R1.B", "R2.B", "R3.B", "R4.B", "R5.B", "R6.B", "R7.B",
+  "P0.L", "P1.L", "P2.L", "P3.L", "P4.L", "P5.L", "SP.L", "FP.L",
+  "P0.H", "P1.H", "P2.H", "P3.H", "P4.H", "P5.H", "SP.H", "FP.H",
+  "I0.L", "I1.L", "I2.L", "I3.L", "M0.L", "M1.L", "M2.L", "M3.L",
+  "B0.L", "B1.L", "B2.L", "B3.L", "L0.L", "L1.L", "L2.L", "L3.L",
+  "I0.H", "I1.H", "I2.H", "I3.H", "M0.H", "M1.H", "M2.H", "M3.H",
+  "B0.H", "B1.H", "B2.H", "B3.H", "L0.H", "L1.H", "L2.H", "L3.H",
+  "AC0_COPY", "V_COPY", "RND_MOD",
+  "CS", "DS"
+};

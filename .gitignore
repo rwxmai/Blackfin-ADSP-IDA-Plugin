@@ -1,0 +1,11 @@
+/build/
+__pycache__/
+/tests/*.json
+/tests/firmware-disassembly.txt
+/*.zip
+.DS_Store
+*.i64
+*.id[012]
+*.bin
+*.log
+*.reg
