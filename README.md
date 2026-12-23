@@ -22,4 +22,4 @@ macOS on Apple Silicon, with IDAPython. i tested 9.3 on the M8 firmware.
 2. copy the contents of `procs`, `loaders`, `cfg` and `plugins` into the matching folders in `~/.idapro/`.
 3. restart IDA and open the extracted `BF.bin` as a BF561 boot stream. for raw code, pick `Blackfin` and set the load address.
 
-press `Ctrl+Shift+F5` in a function for pseudocode. it’s a separate viewer from Hex-Rays.
+press `Ctrl+Shift+F5` in a function for pseudocode.
