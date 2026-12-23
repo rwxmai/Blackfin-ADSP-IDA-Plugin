@@ -1,6 +1,6 @@
 # Blackfin ADSP IDA Pro Processor Module
 
-just a simple IDA Pro plugin for the Blackfin instruction set. i was interested in reverse engineering the Leica M8 firmware so i got chatgpt to slop something up for this, hopefully this can be of use to somebody else :D
+just a simple IDA Pro plugin for the Blackfin instruction set. i was interested in [reverse engineering the Leica M8 firmware](https://maisie.ng/blog/image-compression-of-the-leica-m8/) so i got chatgpt to slop something up for this, hopefully this can be of use to somebody else :D
 
 based on [Andreas Schuler’s Blackfin plugin](https://github.com/krater/Blackfin-IDA-Pro-Plugin).
 
